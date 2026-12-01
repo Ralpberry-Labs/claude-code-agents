@@ -1,0 +1,6 @@
+title: "Claude Code Agents: 30 Ready-to-Use Subagents for Code Review, Testing, Security and More"
+description: "Claude Code agents: 30 ready-to-use subagents (.claude/agents/*.md) for code review, security, tests, debugging, CI, SQL, migrations, Terraform, Kubernetes, incidents, prompts, accessibility, docs and releases. Copy or install as a plugin."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

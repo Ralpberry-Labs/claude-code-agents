@@ -1,0 +1,17 @@
+{
+  "name": "ralpberry-subagents",
+  "description": "Specialist subagents for Claude Code by Ralpberry Labs.",
+  "owner": {
+    "name": "Ralpberry Labs",
+    "url": "https://github.com/Ralpberry-Labs"
+  },
+  "plugins": [
+    {
+      "name": "specialist-subagents",
+      "source": "./",
+      "description": "30 focused subagents for review, security, testing, debugging, CI, infrastructure, incidents, docs, releases, databases, prompts and UI quality.",
+      "category": "development",
+      "tags": ["subagents", "code-review", "testing", "security"]
+    }
+  ]
+}

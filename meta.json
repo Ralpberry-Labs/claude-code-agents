@@ -1,0 +1,18 @@
+{
+  "description": "Claude Code agents: 30 ready-to-use subagents (.claude/agents/*.md) for code review, security, tests, debugging, CI, SQL, migrations, Terraform, Kubernetes, incidents, prompts, accessibility, docs and releases. Copy or install as a plugin.",
+  "topics": [
+    "claude-code-agents",
+    "claude-code",
+    "subagents",
+    "claude-code-subagents",
+    "ai-agents",
+    "agentic-coding",
+    "code-review",
+    "claude-code-plugin",
+    "prompt-engineering",
+    "developer-tools",
+    "ai-coding-assistant",
+    "llm"
+  ],
+  "pages": true
+}

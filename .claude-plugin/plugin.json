@@ -1,0 +1,13 @@
+{
+  "name": "specialist-subagents",
+  "version": "1.0.0",
+  "description": "30 focused subagents for code review, security audits, testing, debugging, CI fixes, infrastructure reviews, incidents, docs, releases, databases, prompts and UI quality.",
+  "author": {
+    "name": "Ralpberry Labs",
+    "url": "https://github.com/Ralpberry-Labs"
+  },
+  "homepage": "https://github.com/Ralpberry-Labs/claude-code-agents",
+  "repository": "https://github.com/Ralpberry-Labs/claude-code-agents",
+  "license": "MIT",
+  "keywords": ["subagents", "code-review", "testing", "security", "debugging", "documentation"]
+}
